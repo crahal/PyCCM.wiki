@@ -1,5 +1,3 @@
-# Demographic Research Methods and the PyCCM Library
-
 **Charles Rahal**  
 *Leverhulme Centre for Demographic Science, Nuffield College, University of Oxford*  
 📧 [charles.rahal@demography.ox.ac.uk](mailto:charles.rahal@demography.ox.ac.uk)  
