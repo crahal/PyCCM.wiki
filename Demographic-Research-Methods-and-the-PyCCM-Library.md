@@ -54,7 +54,7 @@ The course will be split into multiple types of sessions.
    *Computational Approaches to Social Determinants of Health.*
 
 6. **Day Three — Morning (Lecture 3 by CR):**  
-   *Fertility and Migration.*
+   *Fertility and Migration. Unabriding abridged data for mortality, fertility, and migration.*
 
 7. **Day Three — Afternoon (Lab 3 by JY):**  
    *Calculating ASFRs and TFRs. Closed and Open CCM analysis.*
