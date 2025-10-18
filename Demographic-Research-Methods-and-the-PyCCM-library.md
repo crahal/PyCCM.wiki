@@ -12,8 +12,7 @@
 
 ## Introduction
 
-The course will be given by the authors across four days from **October 27th through October 30th, 2025**.  
-It will be held in **room ABC XYZ** at the *Banco de la Republica*.  
+The course will be given by the authors across four days from **October 27th through October 30th/31st, 2025**. It will be held in **room ABC XYZ** at the *Banco de la Republica*.  
 
 The learning objectives are to:
 
