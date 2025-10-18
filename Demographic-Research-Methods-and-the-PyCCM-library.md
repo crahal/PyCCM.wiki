@@ -1,4 +1,3 @@
-Welcome to the PyCCM wiki!
 # Demographic Research Methods and the PyCCM Library
 
 **Charles Rahal**  
