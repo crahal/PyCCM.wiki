@@ -34,7 +34,7 @@ The course will be split into multiple types of sessions.
 - **Lectures:** 10am–1pm on the first three days.  
 - **Labs:** 2pm–4pm on the first three days.  
 - **Research Talks:** 4:30-5:30pm on Tuesday and Thursday
-- **Final Day:** A “hackathon” in the morning and two research talks in the afternoon.  
+- **Final Day:** A “hackathon” in the morning, followed by roundtable discussions.
 
 ### Detailed Schedule
 
