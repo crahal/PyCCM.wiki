@@ -85,7 +85,7 @@ Preston *et al.* is the canonical text that we closely follow. Keyfitz and Caswe
 
 ## Assessment
 
-There will be **no formative or summative assessments** for this course.
+There will be **no formal** assessments for this course, but each day will contain some optional homework if we don't get through it during the computer labs.
 
 ---
 
